@@ -119,7 +119,7 @@ Security engineer and open-source contributor in **Vietnam**. Most of my time go
 
 <div align="center">
 
-### ▸ `links`
+### ▸ `contact`
 
 <a href="https://x.com/JackyChun96" target="_blank"><img src="https://img.shields.io/badge/X-0d0d0d?style=for-the-badge&logo=x&logoColor=00f0ff" /></a>
 <a href="mailto:dangnhatrin90@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-0d0d0d?style=for-the-badge&logo=gmail&logoColor=ff003c" /></a>
