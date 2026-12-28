@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,15:00f0ff,40:7028e4,65:ff003c,100:0d0d0d&height=250&section=header&text=RINZ27&fontSize=80&fontColor=00f0ff&fontAlignY=35&desc=APPSEC%20ENGINEER%20%C2%B7%20VULNERABILITY%20RESEARCH%20%C2%B7%20OPEN%20SOURCE&descSize=14&descColor=b0b0b0&descAlignY=58&animation=fadeIn"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=1000&color=00F0FF&center=true&vCenter=true&multiline=true&repeat=true&width=820&height=95&lines=%24+sast-sieve+ingest+.%2Freports+--min-severity+HIGH;%24+semgrep+scan+--config+p%2Fsecurity-audit+--json;%24+codeql+database+analyze+db+--format%3Dsarif-latest" alt="Terminal commands" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=1000&color=00F0FF&center=true&vCenter=true&multiline=true&repeat=true&width=820&height=95&lines=%24+semgrep+scan+--config+p%2Fsecurity-audit+--json;%24+codeql+database+analyze+db+--format%3Dsarif-latest" alt="Terminal commands" /></a>
 
 <br/>
 
