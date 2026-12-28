@@ -21,7 +21,7 @@ Security engineer and open-source contributor in **Vietnam**. Most of my time go
 
 - **Focus**: source auditing, SAST triage, state and logic flaws
 - **Upstream**: langchain, ray, vllm, OpenHands, kornia, finos
-- **Tooling**: [**sast-sieve**](https://github.com/RinZ27/sast-sieve), CodeQL, Semgrep, Zizmor, Slither
+- **Tooling**: CodeQL, Semgrep, Zizmor, Slither
 - **Stack**: Python, Go, TypeScript, Rust, Bash
 
 <br clear="right"/>
