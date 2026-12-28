@@ -28,18 +28,6 @@ Security engineer and open-source contributor in **Vietnam**. Most of my time go
 
 ---
 
-## ▸ `ls -la ~/projects`
-
-<div align="center">
-
-| Project | Summary | Stars |
-|:-------:|:--------|:-----:|
-| [**sast-sieve**](https://github.com/RinZ27/sast-sieve) | Filter test/fixture noise and deduplicate multi-scanner SAST & SARIF output (`npx skills add RinZ27/sast-sieve`) | [![Stars](https://img.shields.io/github/stars/RinZ27/sast-sieve?style=flat-square&color=00f0ff&labelColor=0d0d0d)](https://github.com/RinZ27/sast-sieve) |
-
-</div>
-
----
-
 ## ▸ `cat /var/log/patches.log`
 
 <div align="center">
